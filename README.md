@@ -1,29 +1,52 @@
-# django-netflix-clone
-A simple full-stack clone of Netflix website using Django.
+# Netflix Clone – DevOps CI/CD Project
 
-## This project is the result of this [Dev.to](https://dev.to/fayomihorace/build-a-netflix-clone-with-django-part-1-complete-beginner-course-3al3) tutorial [Build a Netflix clone with Django (Complete beginner course)](https://dev.to/fayomihorace/build-a-netflix-clone-with-django-part-1-complete-beginner-course-3al3).
+A Django-based Netflix Clone application being enhanced with DevOps tools and CI/CD automation.
 
-## Demo
-https://morning-tree-7095.fly.dev/
+## Project Overview
 
-If you're already familiar with Django, you don't need to follow the tutorial.
-Just follow these few step:
+This project demonstrates how to build, test, scan, containerize, and deploy a Django application using DevOps practices.
 
-## Setup the project
-- `virtualenv venv` (make sure you have `virtualenv` installed)
-- `source venv/bin/activate`
-- `pip install -r requirements.txt`
-- `python manage.py migrate`
+## Technologies
 
-## Load fixtures (Optional)
-- `python manage.py loaddata netflix/fixtures/initial.json`
+- Python
+- Django
+- SQLite
+- Git and GitHub
+- Jenkins
+- Docker
+- Trivy
+- SonarQube
 
-## Create superuser (Optional)
-- `python manage.py createsuperuser`
+## Local Setup
 
+1. Create a virtual environment:
 
-## Start the developement server
-- `python manage.py runserver`
+   `python -m venv venv`
 
-## Run tests
-- `python manage.py test`
+2. Activate it (Windows PowerShell):
+
+   `.\venv\Scripts\Activate.ps1`
+
+3. Install dependencies:
+
+   `pip install -r requirements.txt`
+
+4. Run database migrations:
+
+   `python manage.py migrate`
+
+5. Start the development server:
+
+   `python manage.py runserver`
+
+6. Open `http://127.0.0.1:8000/` in your browser.
+
+## Original Project
+
+This application is based on the Django Netflix Clone tutorial:
+
+https://dev.to/fayomihorace/build-a-netflix-clone-with-django-part-1-complete-beginner-course-3al3
+
+## DevOps Implementation
+
+The CI/CD pipeline and deployment configuration will be documented as the project progresses.
