@@ -25,3 +25,4 @@ develop-eggs/
 
 # Log files
 *.log
+staticfiles/
